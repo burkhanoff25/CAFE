@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f6efe8">
+  <meta name="description" content="Bean & Bloom — har bir qultumda yangi taassurot. Maxsus qahvalar va o'ziga xos ta'mlar.">
+  <title>Bean & Bloom — Qahva boshqacha</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fredoka:wght@500;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            cream: '#f6efe8',
+            coffee: '#451507',
+            rust: '#a9320b',
+            latte: '#e8dad1',
+            ink: '#24150f'
+          },
+          fontFamily: {
+            sans: ['DM Sans', 'sans-serif'],
+            display: ['Fredoka', 'sans-serif']
+          },
+          boxShadow: {
+            soft: '0 18px 45px rgba(69, 21, 7, .10)',
+            card: '0 12px 30px rgba(69, 21, 7, .09)'
+          }
+        }
+      }
+    }
+  </script>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-cream text-ink font-sans">
+  <header class="site-header" id="top">
+    <nav class="nav-shell">
+      <a class="brand" href="#top" aria-label="Bean and Bloom bosh sahifa">bean<span>&</span>bloom</a>
+      <div class="desktop-nav">
+        <a href="#philosophy">Falsafa</a>
+        <a href="#collection">To‘plam</a>
+        <a href="#menu">Menyu</a>
+        <a href="#guests">Mehmonlar</a>
+        <a href="#visit">Manzil</a>
+      </div>
+      <div class="nav-actions">
+        <button class="icon-button cart-open" aria-label="Savatchani ochish">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1 12H6L5 8Z"/><path d="M9 9V6a3 3 0 0 1 6 0v3"/></svg>
+          <span class="cart-count">0</span>
+        </button>
+        <a href="#contact" class="button button-dark nav-contact">Bog‘lanish</a>
+        <button class="menu-toggle" aria-label="Menyuni ochish" aria-expanded="false">
+          <svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </nav>
+    <div class="mobile-menu" aria-hidden="true">
+      <a href="#philosophy">Falsafa</a><a href="#collection">To‘plam</a><a href="#menu">Menyu</a><a href="#guests">Mehmonlar</a><a href="#visit">Manzil</a><a href="#contact">Bog‘lanish</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero section-wrap">
+      <div class="hero-copy reveal">
+        <p class="eyebrow">Kichik qahva. Katta taassurot.</p>
+        <h1>Qahvaning<br><span>yangi</span> olami</h1>
+        <div class="hero-description">
+          <h2>Har kuni — yangi ta’m</h2>
+          <p>Tanlangan kakao, tabiiy asal va pishgan gilos notalari. Sekin qovurilgan, mehr bilan tayyorlangan maxsus qahvalar.</p>
+          <a class="button button-rust" href="#collection">To‘plamni ko‘rish <svg viewBox="0 0 24 24"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
+          <div class="rating"><span class="stars">★★★★★</span><span>4.9 · 2 300 dan ortiq fikr</span></div>
+        </div>
+      </div>
+      <div class="hero-art reveal">
+        <div class="hero-orbit orbit-one"></div><div class="hero-orbit orbit-two"></div>
+        <span class="bean bean-a"></span><span class="bean bean-b"></span><span class="bean bean-c"></span><span class="bean bean-d"></span><span class="bean bean-e"></span>
+        <div class="hero-sticker">Buyurtma<br>bering</div>
+        <img class="hero-drink" src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=1000&q=90" alt="Muzli latte qahvasi">
+        <div class="hero-mark" aria-hidden="true">
+          <svg viewBox="0 0 64 64"><circle cx="32" cy="32" r="22"/><path d="M22 40c4-13 15-22 22-18 5 3 2 12-5 18-7 6-16 7-18 2-1-2 0-5 1-7"/></svg>
+        </div>
+      </div>
+      <div class="hero-note">Har bir don — o‘z hikoyasiga ega.<br>Har bir qultum — yangi kashfiyot.</div>
+      <div class="hero-side-title">Qiziqqon ta’mlar uchun</div>
+    </section>
+
+    <section class="collection section-wrap" id="collection">
+      <div class="section-intro">
+        <div><p class="eyebrow">Bizning tanlov</p><h2>Sevimli ta’mlaringiz</h2></div>
+        <p>To‘rt xil kayfiyat. Bitta mukammal tanaffus.</p>
+      </div>
+      <div class="filter-row" id="menu">
+        <div class="filter-tabs" role="tablist" aria-label="Mahsulot kategoriyalari">
+          <button class="filter active" data-filter="all">Barchasi</button>
+          <button class="filter" data-filter="signature">Maxsus</button>
+          <button class="filter" data-filter="iced">Muzli</button>
+          <button class="filter" data-filter="hot">Issiq</button>
+        </div>
+        <span class="small-note">4 ta ichimlik · tanlang va buyurtma bering</span>
+      </div>
+      <div class="product-grid" id="product-grid">
+        <article class="product-card" data-category="signature hot" data-id="caramel">
+          <span class="price-tag">$5.60</span><button class="quick-add" aria-label="Caramel Cloud qo‘shish">+</button>
+          <img src="https://images.unsplash.com/photo-1570968915860-54d5c301fa9f?auto=format&fit=crop&w=800&q=85" alt="Caramel Cloud Macchiato">
+          <div class="product-info"><div><h3>Caramel Cloud<br>Macchiato</h3><p>Yumshoq karamel va sut ko‘pigi</p></div><button class="add-button" data-add="caramel" aria-label="Savatchaga qo‘shish"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button></div>
+        </article>
+        <article class="product-card" data-category="signature hot" data-id="mocha">
+          <span class="price-tag">$5.90</span><button class="quick-add" aria-label="Mocha Bloom qo‘shish">+</button>
+          <img src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?auto=format&fit=crop&w=800&q=85" alt="Mocha Bloom">
+          <div class="product-info"><div><h3>Mocha<br>Bloom</h3><p>Shokolad va espresso uyg‘unligi</p></div><button class="add-button" data-add="mocha" aria-label="Savatchaga qo‘shish"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button></div>
+        </article>
+        <article class="product-card" data-category="iced" data-id="vanilla">
+          <span class="price-tag">$4.80</span><button class="quick-add" aria-label="Vanilla Bean qo‘shish">+</button>
+          <img src="https://images.unsplash.com/photo-1517701550927-30cf4ba1dba5?auto=format&fit=crop&w=800&q=85" alt="Vanilla Bean Cold Brew">
+          <div class="product-info"><div><h3>Vanilla Bean<br>Cold Brew</h3><p>Vanil va sovuq damlangan qahva</p></div><button class="add-button" data-add="vanilla" aria-label="Savatchaga qo‘shish"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button></div>
+        </article>
+        <article class="product-card" data-category="iced signature" data-id="brown">
+          <span class="price-tag">$5.40</span><button class="quick-add" aria-label="Brown Sugar qo‘shish">+</button>
+          <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=800&q=85" alt="Brown Sugar Oat Shaken">
+          <div class="product-info"><div><h3>Brown Sugar<br>Oat Shaken</h3><p>Suli suti va jigarrang shakar</p></div><button class="add-button" data-add="brown" aria-label="Savatchaga qo‘shish"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="philosophy section-wrap" id="philosophy">
+      <div class="philosophy-copy reveal">
+        <p class="eyebrow">Bean & Bloom falsafasi</p>
+        <h2>Yaxshi qahva —<br>bu <span>e’tibor</span> bilan.</h2>
+        <p>Biz har bir donni kelib chiqishidan tortib, finjongizga yetib kelguniga qadar qadrlaymiz. Shoshilmaymiz. Chunki yaxshi ta’m vaqt va e’tiborga arziydi.</p>
+        <a class="text-link" href="#visit">Biz haqimizda ko‘proq <svg viewBox="0 0 24 24"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
+      </div>
+      <div class="philosophy-image reveal"><img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=1100&q=90" alt="Qahva tayyorlash jarayoni"><span class="image-caption">Tanlangan donlar. Samimiy yondashuv.</span></div>
+    </section>
+
+    <section class="guest-section section-wrap" id="guests">
+      <div class="guest-heading"><p class="eyebrow">Bizning mehmonlar</p><h2>Har bir qultumda<br>bir tabassum bor.</h2></div>
+      <div class="guest-cup"><img src="https://images.unsplash.com/photo-1517701550927-30cf4ba1dba5?auto=format&fit=crop&w=900&q=90" alt="Muzli qahva stakani"></div>
+      <article class="review-card review-left"><div class="review-person"><span class="avatar">HR</span><div><strong>Hanna R.</strong><span class="stars">★★★★★</span></div></div><p>Oldindan buyurtma berdim, kelganimda qahvam tayyor edi. Kichik e’tibor, katta quvonch.</p></article>
+      <article class="review-card review-right"><div class="review-person"><span class="avatar avatar-two">MB</span><div><strong>Marco B.</strong><span class="stars">★★★★★</span></div></div><p>Espresso tanlashda talabchanman. Bu yerda ta’m va sifat har safar meni xursand qiladi.</p></article>
+    </section>
+
+    <section class="visit section-wrap" id="visit">
+      <div class="visit-image"><img src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?auto=format&fit=crop&w=1200&q=90" alt="Qahvaxona interyeri"></div>
+      <div class="visit-copy"><p class="eyebrow">Bizga tashrif buyuring</p><h2>Bir finjon<br>vaqtingiz bormi?</h2><p>Shinam muhit, yangi qovurilgan qahva va samimiy suhbat sizni kutmoqda.</p><div class="visit-detail"><svg viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg><span>Toshkent, O‘zbekiston<br><small>Manzil keyinroq kiritiladi</small></span></div><div class="visit-detail"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>Har kuni: 08:00 – 22:00<br><small>Dam olish kunlari ham ochiqmiz</small></span></div><a class="button button-dark" href="#contact">Bog‘lanish</a></div>
+    </section>
+
+    <section class="contact section-wrap" id="contact">
+      <div><p class="eyebrow">Aloqada qolamiz</p><h2>Keyingi qahvangiz<br>shu yerdan boshlanadi.</h2></div>
+      <form class="contact-form" id="contact-form">
+        <label for="name">Ismingiz</label><input id="name" name="name" placeholder="Ismingizni kiriting" required>
+        <label for="phone">Telefon raqamingiz</label><input id="phone" name="phone" type="tel" placeholder="+998 __ ___ __ __" required>
+        <button class="button button-rust" type="submit">Xabar yuborish <svg viewBox="0 0 24 24"><path d="M5 12h14M13 5l7 7-7 7"/></svg></button>
+        <p class="form-message" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-top"><a class="brand" href="#top">bean<span>&</span>bloom</a><p>Yaxshi kunlar yaxshi qahvadan boshlanadi.</p><div class="socials"><a href="#" aria-label="Instagram">IG</a><a href="#" aria-label="Telegram">TG</a></div></div>
+    <div class="footer-bottom"><span>© 2026 Bean & Bloom. Barcha huquqlar himoyalangan.</span><div><a href="#philosophy">Falsafa</a><a href="#collection">To‘plam</a><a href="#visit">Manzil</a></div></div>
+  </footer>
+
+  <div class="cart-overlay" id="cart-overlay"></div>
+  <aside class="cart-drawer" id="cart-drawer" aria-label="Savatcha" aria-hidden="true">
+    <div class="cart-head"><div><p class="eyebrow">Sizning tanlovingiz</p><h2>Savatcha</h2></div><button class="cart-close" aria-label="Savatchani yopish"><svg viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></svg></button></div>
+    <div class="cart-items" id="cart-items"><p class="empty-cart">Hozircha savatchangiz bo‘sh.</p></div>
+    <div class="cart-footer"><div class="cart-total"><span>Jami</span><strong id="cart-total">$0.00</strong></div><button class="button button-rust checkout-button">Buyurtmani rasmiylashtirish</button><p class="checkout-note">Demo rejim: buyurtma haqiqiy to‘lovni amalga oshirmaydi.</p></div>
+  </aside>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="js/products.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
